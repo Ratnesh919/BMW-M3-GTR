@@ -16,6 +16,7 @@
 # next.js
 /.next/
 /out/
+/BMW_Website_Ready_to_Host/
 
 # production
 /build

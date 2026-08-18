@@ -1,36 +1,113 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🏎️ BMW M3 GTR — Cinematic Web Experience
 
-## Getting Started
+An immersive, scroll-driven interactive web experience built to showcase the iconic **BMW M3 GTR**. Powered by **Next.js**, **React**, **HTML5 Canvas**, and **GSAP ScrollTrigger**, this application provides a 60fps frame-scrubbing showcase with dynamic HUD overlays, camera transitions, particle effects, and adaptive mobile rendering.
 
-First, run the development server:
+---
+
+## ✨ Features
+
+- **🎬 Dual-Sequence Canvas Engine**:
+  - **Auto-Loop Sequence (225 Frames)**: Smooth continuous loop on initial hero state.
+  - **Scroll-Driven Scrubbing (240 Frames)**: Ultra-responsive 360-degree model walkthrough synced with scroll velocity.
+  - **Smooth Blending**: Dynamic crossfading between auto-loop and user scroll gestures.
+- **⚡ GSAP & ScrollTrigger Magic**:
+  - Pinned canvas viewport with custom scroll physics.
+  - Staggered entrance animations, progressive telemetry HUD counters, and section overlays.
+  - Smooth programmatic navigation scrolling between vehicle design, performance, and engineering specs.
+- **📱 Adaptive Device Architecture**:
+  - Mobile-first canvas optimization with high-DPI scaling (`devicePixelRatio`).
+  - Dynamic neon ambient lighting gradients and atmospheric floating particle system.
+  - Touch-optimized gesture handling and responsive HUD layouts.
+- **🏎️ Futuristic UI / Telemetry HUD**:
+  - Real-time sequence/frame tracker.
+  - High-performance specifications display (Top speed, G-force acceleration, 0-100 km/h).
+  - Custom neon cursor and corner accents.
+
+---
+
+## 🛠️ Tech Stack
+
+- **Framework:** [Next.js](https://nextjs.org/) (App Router, Static Export ready)
+- **UI Library:** [React](https://react.dev/)
+- **Language:** [TypeScript](https://www.typescriptlang.org/)
+- **Animations:** [GSAP (GreenSock Animation Platform)](https://greensock.com/gsap/) + [ScrollTrigger](https://greensock.com/scrolltrigger/) + [ScrollToPlugin](https://greensock.com/scrolltoplugin/)
+- **Rendering:** HTML5 2D Canvas with Image Preloading & Buffering
+- **Styling:** Vanilla CSS with custom design tokens & neon glow effects
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+Ensure you have [Node.js](https://nodejs.org/) (version 18 or higher) and [npm](https://www.npmjs.com/) installed.
+
+### Installation
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/Ratnesh919/BMW-M3-GTR.git
+   cd BMW-M3-GTR
+   ```
+
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+
+3. Run the development server:
+   ```bash
+   npm run dev
+   ```
+
+4. Open your browser and navigate to:
+   ```
+   http://localhost:3000
+   ```
+
+---
+
+## 📦 Building for Production
+
+To create an optimized production build or static export:
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm run build
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+The exported static files will be generated in the `out/` directory, ready to be hosted on GitHub Pages, Vercel, Netlify, Cloudflare Pages, or any static web server.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 📂 Project Structure
 
-## Learn More
+```
+bmw-m3-gtr/
+├── public/
+│   └── frames/
+│       ├── seq1/           # Hero auto-loop frame assets (001-225)
+│       └── seq2/           # Scroll-scrub frame assets (001-240)
+├── src/
+│   └── app/
+│       ├── globals.css     # Design tokens, typography, HUD & animations
+│       ├── layout.tsx      # Root layout & metadata
+│       └── page.tsx        # Canvas engine, GSAP ScrollTrigger & UI
+├── next.config.ts          # Next.js configuration (Static export mode)
+├── package.json            # Project scripts and dependencies
+└── tsconfig.json           # TypeScript configuration
+```
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 👤 Author
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+**Ratnesh Kumar Singh**
 
-## Deploy on Vercel
+- GitHub: [@Ratnesh919](https://github.com/Ratnesh919)
+- Email: [kumarsinghratnesh3@gmail.com](mailto:kumarsinghratnesh3@gmail.com)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+---
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 📄 License
+
+This project is created for showcase and educational purposes.
