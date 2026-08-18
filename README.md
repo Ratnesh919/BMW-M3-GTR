@@ -2,6 +2,8 @@
 
 An immersive, scroll-driven interactive web experience built to showcase the iconic **BMW M3 GTR**. Powered by **Next.js**, **React**, **HTML5 Canvas**, and **GSAP ScrollTrigger**, this application provides a 60fps frame-scrubbing showcase with dynamic HUD overlays, camera transitions, particle effects, and adaptive mobile rendering.
 
+🌐 **Live Demo:** [https://relaxed-nasturtium-3abd55.netlify.app](https://relaxed-nasturtium-3abd55.netlify.app)
+
 ---
 
 ## ✨ Features
